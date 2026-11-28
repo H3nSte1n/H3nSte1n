@@ -29,29 +29,8 @@ I wanted to build something that feels personal and is fun to explore.
 
 **[Explore my workshop →](https://workshop.steinhauer.dev/)**
 
-## Selected projects
-
-A few personal projects I've enjoyed building and learning from.
-
-<p>
-  <a href="https://github.com/H3nSte1n/go-oauth-provider">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=H3nSte1n&repo=go-oauth-provider&bg_color=F5F0E6&title_color=233E33&text_color=526358&icon_color=A74B2D&border_color=DDD8C8&border_radius=12" alt="Go OAuth Provider">
-  </a>
-  <a href="https://github.com/H3nSte1n/ci-orchestrator">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=H3nSte1n&repo=ci-orchestrator&bg_color=F5F0E6&title_color=233E33&text_color=526358&icon_color=A74B2D&border_color=DDD8C8&border_radius=12" alt="CI Orchestrator">
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/H3nSte1n/skills">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=H3nSte1n&repo=skills&bg_color=F5F0E6&title_color=233E33&text_color=526358&icon_color=A74B2D&border_color=DDD8C8&border_radius=12" alt="Agent Skills">
-  </a>
-  <a href="https://github.com/H3nSte1n/coverage-badge-creator">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=H3nSte1n&repo=coverage-badge-creator&bg_color=F5F0E6&title_color=233E33&text_color=526358&icon_color=A74B2D&border_color=DDD8C8&border_radius=12" alt="Coverage Badge Creator">
-  </a>
-</p>
-
-**Currently building:** My own Agentic Assistant.
+## Currently building
+I'm working on my own agentic assistant.
 
 ## My toolkit
 
