@@ -29,9 +29,6 @@ I wanted to build something that feels personal and is fun to explore.
 
 **[Explore my workshop →](https://workshop.steinhauer.dev/)**
 
-## Currently building
-I'm working on my own agentic assistant.
-
 ## My toolkit
 
 <p>
@@ -56,7 +53,7 @@ I'm working on my own agentic assistant.
 | Backend & APIs | Gin, Ktor, Ruby on Rails, OpenAPI, OAuth 2.0, JWT |
 | Data & messaging | PostgreSQL, MongoDB, OpenSearch, Kafka |
 | Infrastructure | Docker, Kubernetes, Helm, Podman |
-| Development & delivery | Git, GitHub Actions, GitLab, MockK |
+| Development & delivery | Git, GitHub Actions, GitLab |
 | Frontend | Svelte, React, HTML, CSS, SCSS, SVG, Webpack |
 
 </details>
